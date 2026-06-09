@@ -22,7 +22,7 @@ resultado = dividir(10, 5)    # 2.0
 
 ## Requisitos
 
-- Pyhton 3.8+
+- Python 3.8+
 
 ## Instalação
 
